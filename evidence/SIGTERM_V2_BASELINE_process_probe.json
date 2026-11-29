@@ -1,0 +1,7 @@
+{
+  "sentinel_returncode": -15,
+  "test_child_process_state_after_parent_SIGTERM": "S",
+  "outcome": "FAIL_CHILD_SURVIVES",
+  "stdout_tail": "",
+  "stderr_tail": ""
+}

@@ -1,0 +1,7 @@
+{
+  "sentinel_returncode": 2,
+  "test_child_process_state_after_parent_SIGINT": null,
+  "outcome": "PASS_CHILD_STOPPED",
+  "stdout_tail": "{\n  \"status\": \"STOPPED\",\n  \"reason\": \"Operator interrupted during tests\"\n}\n",
+  "stderr_tail": ""
+}

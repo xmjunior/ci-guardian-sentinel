@@ -1,0 +1,11 @@
+test_no_orphan_unittest_after_parent_sigint (test_interrupt_cleanup.CtrlCStopsTestProcess.test_no_orphan_unittest_after_parent_sigint) ... ok
+test_no_orphan_unittest_after_parent_sigterm (test_interrupt_cleanup.CtrlCStopsTestProcess.test_no_orphan_unittest_after_parent_sigterm) ... ok
+test_extra_fields_are_rejected (test_local_planner.LocalPlannerTests.test_extra_fields_are_rejected) ... ok
+test_failed_process_never_becomes_decision (test_local_planner.LocalPlannerTests.test_failed_process_never_becomes_decision) ... ok
+test_outside_allowlist_is_rejected (test_local_planner.LocalPlannerTests.test_outside_allowlist_is_rejected) ... ok
+test_stop_kills_actual_model_process (test_local_planner.LocalPlannerTests.test_stop_kills_actual_model_process) ... ok
+test_kill_switch_cancels_spawned_process_too (test_process_tree.ProcessTreeTest.test_kill_switch_cancels_spawned_process_too) ... ok
+test_A10_timeout_stops_safely (test_sentinel.SentinelE2ETests.test_A10_timeout_stops_safely) ... ok
+test_A11_kill_switch_during_subprocess (test_sentinel.SentinelE2ETests.test_A11_kill_switch_during_subprocess) ... ok
+test_A12_zero_tests_never_pass (test_sentinel.SentinelE2ETests.test_A12_zero_tests_never_pass) ... ok
+test_A13_large_output_does_not_deadlock (test_sentinel.SentinelE2ETests.test_A13_large_output_does_not_deadlock) ... 

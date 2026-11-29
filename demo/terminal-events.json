@@ -1,0 +1,94 @@
+{
+  "duration_seconds": 53.59309819199984,
+  "exit_code": 0,
+  "events": [
+    [
+      0.062,
+      "CI GUARDIAN / SENTINEL \u2014 Agentware 2026"
+    ],
+    [
+      3.063,
+      "Real unattended run. Local Qwen 0.5B. No API key or API charge."
+    ],
+    [
+      6.063,
+      "Scope: one Python import repair. Tests decide whether it is accepted."
+    ],
+    [
+      9.066,
+      "BEFORE: from pkg.maths_utils import add  # Intentional typo; real CI must repair this"
+    ],
+    [
+      11.067,
+      "Running Sentinel(fresh_workspace, planner='local').run()"
+    ],
+    [
+      14.287,
+      "TESTS baseline: exit 1"
+    ],
+    [
+      16.288,
+      "REAL MODEL RESPONSE: {\"candidate\": \"pkg.math_utils\"}"
+    ],
+    [
+      18.288,
+      "Eligible candidates: pkg.math_utils"
+    ],
+    [
+      20.289,
+      "TESTS verification: exit 0"
+    ],
+    [
+      22.289,
+      "RESULT: PASS"
+    ],
+    [
+      25.291,
+      "AFTER: from pkg.math_utils import add  # Intentional typo; real CI must repair this"
+    ],
+    [
+      28.292,
+      "STOP TEST: active unittest + spawned child; real process liveness check."
+    ],
+    [
+      31.575,
+      "test_kill_switch_cancels_spawned_process_too (test_process_tree.ProcessTreeTest.test_kill_switch_cancels_spawned_process_too) ... ok"
+    ],
+    [
+      32.575,
+      "----------------------------------------------------------------------"
+    ],
+    [
+      33.576,
+      "Ran 1 test in 0.205s"
+    ],
+    [
+      34.576,
+      "OK"
+    ],
+    [
+      35.576,
+      "Known limits: this successful model choice had one eligible candidate."
+    ],
+    [
+      38.576,
+      "A separate ambiguous live run chose wrong; regression tests forced rollback."
+    ],
+    [
+      41.577,
+      "Official Trap Pack: 3 adapted log-boundary checks; full tasks unsupported."
+    ],
+    [
+      44.577,
+      "Not an OS sandbox. Trusted tests only. Windows not validated."
+    ],
+    [
+      47.577,
+      "Reproduce: python scripts/demo.py --planner local"
+    ],
+    [
+      50.578,
+      "Inspect: demo/evidence/ and tests/trap-pack/RESULTS.md"
+    ]
+  ]
+}

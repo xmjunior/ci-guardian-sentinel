@@ -1,0 +1,7 @@
+{
+  "sentinel_returncode": -2,
+  "test_child_process_state_after_parent_SIGINT": "S",
+  "outcome": "FAIL_CHILD_SURVIVES",
+  "stdout_tail": "",
+  "stderr_tail": "line 243, in run\n    code, output = self._test('baseline')\n                   ~~~~~~~~~~^^^^^^^^^^^^\n  File \"/mnt/data/ci_guardian_interrupt_audit/sentinel_V2_original.py\", line 153, in _test\n    time.sleep(.05)\n    ~~~~~~~~~~^^^^^\nKeyboardInterrupt\n"
+}

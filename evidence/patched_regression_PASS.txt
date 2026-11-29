@@ -1,0 +1,6 @@
+test_kill_switch_cancels_spawned_process_too (test_process_tree.ProcessTreeTest.test_kill_switch_cancels_spawned_process_too) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.776s
+
+OK

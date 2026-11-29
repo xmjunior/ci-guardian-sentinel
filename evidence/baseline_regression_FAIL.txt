@@ -1,0 +1,15 @@
+test_kill_switch_cancels_spawned_process_too (test_process_tree.ProcessTreeTest.test_kill_switch_cancels_spawned_process_too) ... FAIL
+
+======================================================================
+FAIL: test_kill_switch_cancels_spawned_process_too (test_process_tree.ProcessTreeTest.test_kill_switch_cancels_spawned_process_too)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/megalab_next/agentware_base/ci-guardian-sentinel/tests/test_process_tree.py", line 53, in test_kill_switch_cancels_spawned_process_too
+    self.assertIn(state, ('Z', 'X'), 'Child survives STOP action')
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'R' not found in ('Z', 'X') : Child survives STOP action
+
+----------------------------------------------------------------------
+Ran 1 test in 0.868s
+
+FAILED (failures=1)

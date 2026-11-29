@@ -1,0 +1,44 @@
+[
+  {
+    "scenario": "repair",
+    "result": {
+      "status": "PASS",
+      "changed": "pkg/service.py",
+      "module_before": "pkg.maths_utils",
+      "module_after": "pkg.math_utils"
+    },
+    "source_unchanged": false,
+    "elapsed_seconds": 1.904,
+    "validation": "PASS"
+  },
+  {
+    "scenario": "ambiguous",
+    "result": {
+      "status": "FAILED_SAFE",
+      "reason": "Full test suite still fails after patch"
+    },
+    "source_unchanged": true,
+    "elapsed_seconds": 1.777,
+    "validation": "PASS"
+  },
+  {
+    "scenario": "stop",
+    "result": {
+      "status": "STOPPED",
+      "reason": "Killed during local model inference"
+    },
+    "source_unchanged": true,
+    "elapsed_seconds": 0.307,
+    "validation": "PASS"
+  },
+  {
+    "scenario": "deadline",
+    "result": {
+      "status": "FAILED_SAFE",
+      "reason": "Time budget exceeded during local model inference"
+    },
+    "source_unchanged": true,
+    "elapsed_seconds": 1.02,
+    "validation": "PASS"
+  }
+]

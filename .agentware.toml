@@ -1,0 +1,3 @@
+name = "CI Guardian — Sentinel"
+track = "Developer Workflow"
+pitch = "An unattended, auditable CI repair agent that can stop itself and roll back safely."
